@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generatedAt": "2026-12-18T09:30:16.431322+00:00",
-  "count": 206,
+  "generatedAt": "2026-12-19T09:07:43.992133+00:00",
+  "count": 188,
   "features": [
     {
       "type": "Feature",
@@ -55,33 +55,6 @@
         "experienceExige": "D",
         "experienceLibelle": "Débutant accepté - Compétences en Plomberie et/ou Elec",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FBXZ"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.67613,
-          -20.995245
-        ]
-      },
-      "properties": {
-        "id": "216KXTV",
-        "intitule": "Charpentier Soudeur (H/F)",
-        "entreprise": "CONSTRUCTION VILLAS REUNION",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - BRAS PANON - Chantiers sur toute l'île",
-        "codePostal": "97412",
-        "dateCreation": "2026-11-16T08:38:18.009Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Métallier / Métallière",
-        "romeDomaineCode": "H",
-        "romeDomaine": "Industrie",
-        "experienceExige": "E",
-        "experienceLibelle": "2 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216KXTV"
       }
     },
     {
@@ -715,33 +688,6 @@
         ]
       },
       "properties": {
-        "id": "217BXHN",
-        "intitule": "Maçon en apprentissage (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 24 Mois",
-        "communeLibelle": "974 - LA POSSESSION",
-        "codePostal": "97419",
-        "dateCreation": "2026-12-01T11:27:19.078Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Maçon / Maçonne",
-        "romeDomaineCode": "F",
-        "romeDomaine": "Construction, bâtiment et travaux publics",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217BXHN"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.381282,
-          -20.984652
-        ]
-      },
-      "properties": {
         "id": "216SCXN",
         "intitule": "Maçon / Maçonne Voiries et Réseaux Divers (VRD)",
         "entreprise": "Entreprise non précisée",
@@ -784,6 +730,33 @@
         "experienceExige": "E",
         "experienceLibelle": "2 An(s) - Maçon Blocs US",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/216HYWX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.651052,
+          -20.932745
+        ]
+      },
+      "properties": {
+        "id": "216JSLG",
+        "intitule": "Ouvrier polyvalent de la rénovation second oeuvre 118-126 (H/F)",
+        "entreprise": "SOLUTIS",
+        "typeContrat": "CDD",
+        "typeContratLibelle": "CDD - 6 Mois",
+        "communeLibelle": "974 - ST ANDRE",
+        "codePostal": "97440",
+        "dateCreation": "2026-11-13T06:40:25.548Z",
+        "salaireLibelle": "Horaire de 14.07 Euros à 14.91 Euros",
+        "romeLibelle": "Agent / Agente d'entretien du bâtiment",
+        "romeDomaineCode": "I",
+        "romeDomaine": "Installation et maintenance",
+        "experienceExige": "E",
+        "experienceLibelle": "12 Mois - RENOVATION / REHABILITATION",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216JSLG"
       }
     },
     {
@@ -1228,33 +1201,6 @@
         ]
       },
       "properties": {
-        "id": "216ZCPH",
-        "intitule": "Barista",
-        "entreprise": "SIMONE SDI",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST DENIS",
-        "codePostal": "97400",
-        "dateCreation": "2026-11-28T15:20:47.937Z",
-        "salaireLibelle": "Horaire de 12.51 Euros à 12.68 Euros",
-        "romeLibelle": "Barista",
-        "romeDomaineCode": "G",
-        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZCPH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.446322,
-          -20.896054
-        ]
-      },
-      "properties": {
         "id": "217MCCL",
         "intitule": "Secrétaire médical / Secrétaire médicale",
         "entreprise": "Entreprise non précisée",
@@ -1297,33 +1243,6 @@
         "experienceExige": "E",
         "experienceLibelle": "12 Mois - Poste similaire",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HSHS"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.446322,
-          -20.896054
-        ]
-      },
-      "properties": {
-        "id": "216GKLH",
-        "intitule": "HÔTE D'ACCUEIL / RÉCEPTIONNISTE H/F",
-        "entreprise": "SA ECON MIXTE NORDEV DEVELOP NORD REUN",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST DENIS",
-        "codePostal": "97400",
-        "dateCreation": "2026-11-10T08:08:08.594Z",
-        "salaireLibelle": "Mensuel de 1950.0 Euros",
-        "romeLibelle": "Chargé / Chargée d'accueil",
-        "romeDomaineCode": "M",
-        "romeDomaine": "Support à l'entreprise",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216GKLH"
       }
     },
     {
@@ -1844,33 +1763,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          55.446322,
-          -20.896054
-        ]
-      },
-      "properties": {
-        "id": "216TPWB",
-        "intitule": "Mécanicien / Mécanicienne VL",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 6 Mois",
-        "communeLibelle": "974 - SAINT-DENIS",
-        "codePostal": "97400",
-        "dateCreation": "2026-11-24T08:17:18.374Z",
-        "salaireLibelle": "Horaire de 12.31 Euros",
-        "romeLibelle": "Mécanicien / Mécanicienne automobile",
-        "romeDomaineCode": "I",
-        "romeDomaine": "Installation et maintenance",
-        "experienceExige": "E",
-        "experienceLibelle": "24 Mois",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216TPWB"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           55.507593,
           -20.915298
         ]
@@ -2195,33 +2087,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          55.446322,
-          -20.896054
-        ]
-      },
-      "properties": {
-        "id": "215ZQQR",
-        "intitule": "VENDEUR/SE EN PIZZERIA (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 12 Mois",
-        "communeLibelle": "974 - ST DENIS",
-        "codePostal": "97400",
-        "dateCreation": "2026-11-04T05:57:47.222Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Equipier polyvalent / Equipière polyvalente de restauration rapide",
-        "romeDomaineCode": "G",
-        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
-        "experienceExige": "E",
-        "experienceLibelle": "12 Mois - Sur un poste similaire",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/215ZQQR"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           55.308426,
           -21.217058
         ]
@@ -2350,60 +2215,6 @@
         "experienceExige": "E",
         "experienceLibelle": "2 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MLQZ"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.308426,
-          -21.217058
-        ]
-      },
-      "properties": {
-        "id": "213HSYT",
-        "intitule": "Chef équipe entretien et nettoyage H/F",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - Saint-Leu - STELLA",
-        "codePostal": "97416",
-        "dateCreation": "2026-09-03T08:59:48.588Z",
-        "salaireLibelle": "Mensuel de 2040.0 Euros",
-        "romeLibelle": "Agent / Agente de nettoyage industriel",
-        "romeDomaineCode": "K",
-        "romeDomaine": "Services à la personne et à la collectivité",
-        "experienceExige": "E",
-        "experienceLibelle": "3 An(s) - Sur le même poste",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/213HSYT"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.437961,
-          -21.264415
-        ]
-      },
-      "properties": {
-        "id": "217RXYS",
-        "intitule": "MERCHANDISER expérimenté Grande distribution/supérette (H/F)",
-        "entreprise": "BOUTIK PEI",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 3 Mois",
-        "communeLibelle": "974 - ST LOUIS",
-        "codePostal": "97421",
-        "dateCreation": "2026-12-16T10:35:35.663Z",
-        "salaireLibelle": "Mensuel de 1897.35 Euros",
-        "romeLibelle": "Chargé / Chargée de merchandising",
-        "romeDomaineCode": "D",
-        "romeDomaine": "Commerce, vente et grande distribution",
-        "experienceExige": "E",
-        "experienceLibelle": "12 Mois",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217RXYS"
       }
     },
     {
@@ -2929,33 +2740,6 @@
         ]
       },
       "properties": {
-        "id": "216TVNX",
-        "intitule": "Secrétaire comptable - CONTRAT D'APPRENTISSAGE (H/F)",
-        "entreprise": "DAFFY FINANCE",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 18 Mois",
-        "communeLibelle": "974 - ST PAUL",
-        "codePostal": "97411",
-        "dateCreation": "2026-11-24T10:35:35.937Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Secrétaire comptable",
-        "romeDomaineCode": "M",
-        "romeDomaine": "Support à l'entreprise",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216TVNX"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.296018,
-          -21.020428
-        ]
-      },
-      "properties": {
         "id": "216NMKW",
         "intitule": "Responsable qualité",
         "entreprise": "CLINIQUE LES OLIVIERS",
@@ -3469,6 +3253,33 @@
         ]
       },
       "properties": {
+        "id": "215LXPN",
+        "intitule": "Boulanger / Boulangère",
+        "entreprise": "Entreprise non précisée",
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "communeLibelle": "974 - ST PAUL - ST Gilles les bains",
+        "codePostal": "97411",
+        "dateCreation": "2026-10-21T06:46:34.161Z",
+        "salaireLibelle": null,
+        "romeLibelle": "Boulanger / Boulangère",
+        "romeDomaineCode": "D",
+        "romeDomaine": "Commerce, vente et grande distribution",
+        "experienceExige": "E",
+        "experienceLibelle": "5 An(s)",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/215LXPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.296018,
+          -21.020428
+        ]
+      },
+      "properties": {
         "id": "212TCXS",
         "intitule": "Boulanger / Boulangère (H/F)",
         "entreprise": "PAPANGUE",
@@ -3484,6 +3295,33 @@
         "experienceExige": "E",
         "experienceLibelle": "2 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/212TCXS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.296018,
+          -21.020428
+        ]
+      },
+      "properties": {
+        "id": "217TWVW",
+        "intitule": "Chef / Cheffe de partie",
+        "entreprise": "TI BOKAL",
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "communeLibelle": "974 - Saint-Paul - SAINT GILLES LES BAINS",
+        "codePostal": "97411",
+        "dateCreation": "2026-12-18T10:48:52.359Z",
+        "salaireLibelle": null,
+        "romeLibelle": "Cuisinier / Cuisinière",
+        "romeDomaineCode": "G",
+        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
+        "experienceExige": "E",
+        "experienceLibelle": "1 An(s) - à minima au même poste",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TWVW"
       }
     },
     {
@@ -3518,33 +3356,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          55.296018,
-          -21.020428
-        ]
-      },
-      "properties": {
-        "id": "217HYDX",
-        "intitule": "Serveur / Serveuse EN EXTRA (H/F)",
-        "entreprise": "TI BOKAL",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST PAUL - Saint gilles les bains",
-        "codePostal": "97411",
-        "dateCreation": "2026-12-07T12:59:21.373Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Serveur / Serveuse en restauration",
-        "romeDomaineCode": "G",
-        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
-        "experienceExige": "E",
-        "experienceLibelle": "3 An(s) - 3 ans EXIGE",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HYDX"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           55.285337,
           -21.029683
         ]
@@ -3565,33 +3376,6 @@
         "experienceExige": "D",
         "experienceLibelle": "Débutant accepté",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217CWDG"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.296018,
-          -21.020428
-        ]
-      },
-      "properties": {
-        "id": "216YCRS",
-        "intitule": "Agent commercial en immobilier haut de gamme (H/F) - statut indép",
-        "entreprise": "ALMA COLLECTION",
-        "typeContrat": "LIB",
-        "typeContratLibelle": "Profession libérale",
-        "communeLibelle": "974 - Saint-Paul - Secteur Ouest - La Réunion",
-        "codePostal": "97411",
-        "dateCreation": "2026-11-27T09:54:55.679Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Conseiller / Conseillère immobilier",
-        "romeDomaineCode": "C",
-        "romeDomaine": "Banque, assurance, immobilier",
-        "experienceExige": "E",
-        "experienceLibelle": "2 An(s) - Minimum",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216YCRS"
       }
     },
     {
@@ -3646,33 +3430,6 @@
         "experienceExige": "E",
         "experienceLibelle": "1 An(s) - milieu du handicap public enfant",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/214SZZL"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
-        "id": "217TQNH",
-        "intitule": "Caissier / Caissière en libre-service",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 3 Mois",
-        "communeLibelle": "974 - ST PIERRE",
-        "codePostal": "97410",
-        "dateCreation": "2026-12-18T08:07:58.689Z",
-        "salaireLibelle": "Mensuel de 1897.35 Euros",
-        "romeLibelle": "Hôte / Hôtesse de caisse",
-        "romeDomaineCode": "D",
-        "romeDomaine": "Commerce, vente et grande distribution",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TQNH"
       }
     },
     {
@@ -4171,33 +3928,6 @@
         ]
       },
       "properties": {
-        "id": "216VTVK",
-        "intitule": "Secrétaire comptable",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 2 Mois",
-        "communeLibelle": "974 - ST PIERRE",
-        "codePostal": "97410",
-        "dateCreation": "2026-11-25T08:23:37.654Z",
-        "salaireLibelle": "Mensuel de 2200.0 Euros - A étudier selon compétence et experience",
-        "romeLibelle": "Secrétaire comptable",
-        "romeDomaineCode": "M",
-        "romeDomaine": "Support à l'entreprise",
-        "experienceExige": "E",
-        "experienceLibelle": "2 An(s) - En tant que secretaire comptable",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216VTVK"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
         "id": "216PVZT",
         "intitule": "Directeur / Directrice des achats",
         "entreprise": "Entreprise non précisée",
@@ -4213,33 +3943,6 @@
         "experienceExige": "E",
         "experienceLibelle": "5 An(s) - Sur un poste similaire",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/216PVZT"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
-        "id": "215XVCV",
-        "intitule": "Adjoint Chef de Rayon Epicerie (H/F)",
-        "entreprise": "EXCELLENCE",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - Saint-Pierre - RAVINE DES CABRIS",
-        "codePostal": "97410",
-        "dateCreation": "2026-11-02T14:38:39.031Z",
-        "salaireLibelle": "Mensuel de 2106.0 Euros - 13e mois",
-        "romeLibelle": "Chef / Cheffe de rayon produits alimentaires",
-        "romeDomaineCode": "D",
-        "romeDomaine": "Commerce, vente et grande distribution",
-        "experienceExige": "E",
-        "experienceLibelle": "1 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/215XVCV"
       }
     },
     {
@@ -4483,60 +4186,6 @@
         "experienceExige": "E",
         "experienceLibelle": "1 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/216VSXB"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
-        "id": "217PHSS",
-        "intitule": "Employé(e) de snack bar (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST PIERRE",
-        "codePostal": "97410",
-        "dateCreation": "2026-12-14T08:58:54.747Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Equipier polyvalent / Equipière polyvalente de restauration rapide",
-        "romeDomaineCode": "G",
-        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PHSS"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
-        "id": "216YDBQ",
-        "intitule": "Agent commercial en immobilier haut de gamme (H/F) - statut indép",
-        "entreprise": "ALMA COLLECTION",
-        "typeContrat": "LIB",
-        "typeContratLibelle": "Profession libérale",
-        "communeLibelle": "974 - Saint-Pierre - Secteur Sud - La Réunion",
-        "codePostal": "97410",
-        "dateCreation": "2026-11-27T10:03:56.811Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Conseiller / Conseillère immobilier",
-        "romeDomaineCode": "C",
-        "romeDomaine": "Banque, assurance, immobilier",
-        "experienceExige": "E",
-        "experienceLibelle": "2 An(s) - Minimum",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216YDBQ"
       }
     },
     {
@@ -5089,33 +4738,6 @@
         ]
       },
       "properties": {
-        "id": "217HRCL",
-        "intitule": "Aide menuisier (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 1 Mois",
-        "communeLibelle": "974 - STE SUZANNE - Sainte Suzanne et Le Port",
-        "codePostal": "97441",
-        "dateCreation": "2026-12-07T10:39:38.811Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Menuisier / Menuisière",
-        "romeDomaineCode": "H",
-        "romeDomaine": "Industrie",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois - Sur même type de poste",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HRCL"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.583655,
-          -20.929168
-        ]
-      },
-      "properties": {
         "id": "216ZRTL",
         "intitule": "RESPONSABLE PROCESS (H/F)",
         "entreprise": "Entreprise non précisée",
@@ -5251,33 +4873,6 @@
         ]
       },
       "properties": {
-        "id": "217KHMG",
-        "intitule": "Technicien / Technicienne courant faible",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - LE TAMPON",
-        "codePostal": "97418",
-        "dateCreation": "2026-12-08T12:55:10.345Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Technicien / Technicienne réseaux mobiles",
-        "romeDomaineCode": "I",
-        "romeDomaine": "Installation et maintenance",
-        "experienceExige": "E",
-        "experienceLibelle": "2 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217KHMG"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.537316,
-          -21.311069
-        ]
-      },
-      "properties": {
         "id": "217HTYH",
         "intitule": "Coiffeur / Coiffeuse dames",
         "entreprise": "FARANDOL COIFFURE",
@@ -5293,60 +4888,6 @@
         "experienceExige": "D",
         "experienceLibelle": "Débutant accepté",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HTYH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.537316,
-          -21.311069
-        ]
-      },
-      "properties": {
-        "id": "215PJWX",
-        "intitule": "Adjoint(e) au responsable technique (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - Le Tampon - PLAINE DES CAFRES",
-        "codePostal": "97418",
-        "dateCreation": "2026-10-23T08:38:06.345Z",
-        "salaireLibelle": "Mensuel de 2408.0 Euros à 2600.0 Euros",
-        "romeLibelle": "Directeur / Directrice de la gestion technique des bâtiments",
-        "romeDomaineCode": "I",
-        "romeDomaine": "Installation et maintenance",
-        "experienceExige": "E",
-        "experienceLibelle": "5 An(s) - MAINTENANCE ET GESTION TECHNIQUE",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/215PJWX"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.537316,
-          -21.311069
-        ]
-      },
-      "properties": {
-        "id": "215GPVP",
-        "intitule": "Directeur(trice) (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - Le Tampon - PLAINE DES CAFRES",
-        "codePostal": "97418",
-        "dateCreation": "2026-10-15T11:03:59.856Z",
-        "salaireLibelle": "Mensuel de 4600.0 Euros à 4800.0 Euros",
-        "romeLibelle": "Directeur / Directrice d'établissement patrimonial",
-        "romeDomaineCode": "K",
-        "romeDomaine": "Services à la personne et à la collectivité",
-        "experienceExige": "E",
-        "experienceLibelle": "5 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/215GPVP"
       }
     },
     {
@@ -5482,33 +5023,6 @@
         "experienceExige": "E",
         "experienceLibelle": "4 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PGHK"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.537316,
-          -21.311069
-        ]
-      },
-      "properties": {
-        "id": "217PGHH",
-        "intitule": "Maçon / Maçonne",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - LE TAMPON",
-        "codePostal": "97418",
-        "dateCreation": "2026-12-14T06:47:18.042Z",
-        "salaireLibelle": "Horaire de 12.51 Euros - SELON COEFFICIENT GRILLE DU BATIMENT ",
-        "romeLibelle": "Maçon / Maçonne",
-        "romeDomaineCode": "F",
-        "romeDomaine": "Construction, bâtiment et travaux publics",
-        "experienceExige": "E",
-        "experienceLibelle": "3 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PGHH"
       }
     },
     {
