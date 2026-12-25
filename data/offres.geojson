@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generatedAt": "2026-12-24T10:15:36.360051+00:00",
-  "count": 184,
+  "generatedAt": "2026-12-25T10:25:04.155811+00:00",
+  "count": 181,
   "features": [
     {
       "type": "Feature",
@@ -904,33 +904,6 @@
         ]
       },
       "properties": {
-        "id": "216TWCN",
-        "intitule": "Coiffeur barber (H/F)",
-        "entreprise": "LE CHANDRA",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 3 Mois",
-        "communeLibelle": "974 - ST BENOIT",
-        "codePostal": "97437",
-        "dateCreation": "2026-11-24T10:46:38.524Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Coiffeur / Coiffeuse",
-        "romeDomaineCode": "D",
-        "romeDomaine": "Commerce, vente et grande distribution",
-        "experienceExige": "E",
-        "experienceLibelle": "1 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216TWCN"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.743972,
-          -21.082542
-        ]
-      },
-      "properties": {
         "id": "216MSQH",
         "intitule": "Ouvrier polyvalent / Ouvrière polyvalente du bâtiment (H/F)",
         "entreprise": "YAROSTRAL BTP",
@@ -1027,33 +1000,6 @@
         "experienceExige": "E",
         "experienceLibelle": "3 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HPGS"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.743972,
-          -21.082542
-        ]
-      },
-      "properties": {
-        "id": "217HLNZ",
-        "intitule": "Ouvrier Polyvalent BTP (H/F)",
-        "entreprise": "CONSTRUCTIONS PLUS",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST BENOIT - Chantiers sur toute l'île",
-        "codePostal": "97437",
-        "dateCreation": "2026-12-07T08:09:33.596Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Maçon / Maçonne",
-        "romeDomaineCode": "F",
-        "romeDomaine": "Construction, bâtiment et travaux publics",
-        "experienceExige": "E",
-        "experienceLibelle": "2 An(s) - Maçon",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HLNZ"
       }
     },
     {
@@ -1189,33 +1135,6 @@
         "experienceExige": "E",
         "experienceLibelle": "12 Mois",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217RSSL"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.446322,
-          -20.896054
-        ]
-      },
-      "properties": {
-        "id": "217LBNF",
-        "intitule": "Auxiliaire de puériculture (H/F)",
-        "entreprise": "LES BABIES",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 4 Mois",
-        "communeLibelle": "974 - Sainte-Clotilde - La Bretagne",
-        "codePostal": "97400",
-        "dateCreation": "2026-12-09T09:14:45.034Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Auxiliaire de puériculture",
-        "romeDomaineCode": "J",
-        "romeDomaine": "Santé",
-        "experienceExige": "E",
-        "experienceLibelle": "1 An(s) - EN CRÊCHE/MICRO OU JARDIN ENFANTS",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217LBNF"
       }
     },
     {
