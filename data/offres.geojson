@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generatedAt": "2026-12-25T10:25:04.155811+00:00",
-  "count": 181,
+  "generatedAt": "2026-12-26T09:52:04.021052+00:00",
+  "count": 173,
   "features": [
     {
       "type": "Feature",
@@ -109,60 +109,6 @@
         "experienceExige": "E",
         "experienceLibelle": "3 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SRQW"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.366895,
-          -21.266027
-        ]
-      },
-      "properties": {
-        "id": "216VSRS",
-        "intitule": "Chargé(e) d'études de prix CVC-Plomberie (H/F)",
-        "entreprise": "BIOCLEANAIR",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 6 Mois",
-        "communeLibelle": "974 - L ETANG SALE",
-        "codePostal": "97427",
-        "dateCreation": "2026-11-25T05:57:13.026Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Chargé / Chargée d'études commerciales",
-        "romeDomaineCode": "M",
-        "romeDomaine": "Support à l'entreprise",
-        "experienceExige": "E",
-        "experienceLibelle": "2 An(s) - Postes similaires",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216VSRS"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.319415,
-          -20.960909
-        ]
-      },
-      "properties": {
-        "id": "217WDWG",
-        "intitule": "Chargé du protocole  / coordonnateur de stages (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - LE PORT",
-        "codePostal": "97420",
-        "dateCreation": "2026-12-21T11:19:10.715Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Coordinateur / Coordinatrice pédagogique",
-        "romeDomaineCode": "K",
-        "romeDomaine": "Services à la personne et à la collectivité",
-        "experienceExige": "E",
-        "experienceLibelle": "1 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217WDWG"
       }
     },
     {
@@ -2173,33 +2119,6 @@
         ]
       },
       "properties": {
-        "id": "216MFYP",
-        "intitule": "Technicien / Technicienne en mobilier publicitaire",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 6 Mois",
-        "communeLibelle": "974 - ST LOUIS",
-        "codePostal": "97421",
-        "dateCreation": "2026-11-17T06:36:30.755Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Agent / Agente de maintenance de mobilier urbain et publicitaire",
-        "romeDomaineCode": "I",
-        "romeDomaine": "Installation et maintenance",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté - Diplome en soudure et/ou expérience",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216MFYP"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.437961,
-          -21.264415
-        ]
-      },
-      "properties": {
         "id": "217YDNW",
         "intitule": "COMPTABLE (H/F)",
         "entreprise": "Entreprise non précisée",
@@ -2620,33 +2539,6 @@
         "experienceExige": "E",
         "experienceLibelle": "2 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PRFY"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.285337,
-          -21.029683
-        ]
-      },
-      "properties": {
-        "id": "217JVHF",
-        "intitule": "Technicien en Nettoyage de Textiles d'Ameublement (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST PAUL - Secteur Ouest et Nord",
-        "codePostal": "97411",
-        "dateCreation": "2026-12-08T07:33:37.144Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Agent / Agente de propreté de locaux",
-        "romeDomaineCode": "K",
-        "romeDomaine": "Services à la personne et à la collectivité",
-        "experienceExige": "E",
-        "experienceLibelle": "1 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217JVHF"
       }
     },
     {
@@ -3172,33 +3064,6 @@
         ]
       },
       "properties": {
-        "id": "216NQCH",
-        "intitule": "Serveur de restaurant en apprentissage (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 12 Mois",
-        "communeLibelle": "974 - ST PAUL - BOUCAN CANOT",
-        "codePostal": "97411",
-        "dateCreation": "2026-11-18T09:25:04.081Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Serveur / Serveuse en restauration",
-        "romeDomaineCode": "G",
-        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216NQCH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.296018,
-          -21.020428
-        ]
-      },
-      "properties": {
         "id": "215LXPN",
         "intitule": "Boulanger / Boulangère",
         "entreprise": "Entreprise non précisée",
@@ -3430,33 +3295,6 @@
         "experienceExige": "E",
         "experienceLibelle": "1 An(s) - milieu du handicap public enfant",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/214SZZL"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
-        "id": "217TQNH",
-        "intitule": "Caissier / Caissière en libre-service",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 3 Mois",
-        "communeLibelle": "974 - ST PIERRE",
-        "codePostal": "97410",
-        "dateCreation": "2026-12-18T08:07:58.689Z",
-        "salaireLibelle": "Mensuel de 1897.35 Euros",
-        "romeLibelle": "Hôte / Hôtesse de caisse",
-        "romeDomaineCode": "D",
-        "romeDomaine": "Commerce, vente et grande distribution",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois - Poste similaire",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TQNH"
       }
     },
     {
@@ -3970,33 +3808,6 @@
         "experienceExige": "E",
         "experienceLibelle": "4 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SRNK"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
-        "id": "217NCVW",
-        "intitule": "Ouvrier Boulanger (H/F)",
-        "entreprise": "LE NID D'ABEILLE",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 3 Mois",
-        "communeLibelle": "974 - ST PIERRE",
-        "codePostal": "97410",
-        "dateCreation": "2026-12-11T07:04:07.807Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Boulanger / Boulangère",
-        "romeDomaineCode": "D",
-        "romeDomaine": "Commerce, vente et grande distribution",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté - Avec diplôme obligatoire",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NCVW"
       }
     },
     {
@@ -4753,33 +4564,6 @@
         "experienceExige": "D",
         "experienceLibelle": "Débutant accepté",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217VXQX"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.537316,
-          -21.311069
-        ]
-      },
-      "properties": {
-        "id": "217QMHR",
-        "intitule": "APPRENTI  Manœuvre polyvalent du bâtiment  (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 24 Mois",
-        "communeLibelle": "974 - Le Tampon - DEPLACEMENT SUR L'ile",
-        "codePostal": "97418",
-        "dateCreation": "2026-12-15T08:25:08.636Z",
-        "salaireLibelle": "Horaire de 12.51 Euros - selon grille apprentissage ",
-        "romeLibelle": "Manœuvre du Bâtiment et des Travaux Publics",
-        "romeDomaineCode": "F",
-        "romeDomaine": "Construction, bâtiment et travaux publics",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217QMHR"
       }
     },
     {
