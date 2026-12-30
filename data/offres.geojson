@@ -1,35 +1,8 @@
 {
   "type": "FeatureCollection",
-  "generatedAt": "2026-12-29T10:54:02.705986+00:00",
-  "count": 167,
+  "generatedAt": "2026-12-30T10:40:13.474142+00:00",
+  "count": 161,
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.67613,
-          -20.995245
-        ]
-      },
-      "properties": {
-        "id": "217VYJV",
-        "intitule": "Assistant / Assistante de vie auprès de personnes handicapées (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - Bras-Panon",
-        "codePostal": "97412",
-        "dateCreation": "2026-12-21T09:42:12.866Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Assistant / Assistante de vie dépendance",
-        "romeDomaineCode": "K",
-        "romeDomaine": "Services à la personne et à la collectivité",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217VYJV"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -197,26 +170,80 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          55.319415,
-          -20.960909
+          55.625783,
+          -21.135044
         ]
       },
       "properties": {
-        "id": "217ZDMP",
-        "intitule": "Vendeur en point chaud (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 3 Mois",
-        "communeLibelle": "974 - Le Port - Centre-ville",
-        "codePostal": "97420",
-        "dateCreation": "2026-12-24T10:35:12.866Z",
+        "id": "218BSWQ",
+        "intitule": "Opérateur polyvalent en charcuterie H/F",
+        "entreprise": "KHEOPS DEVELOPPEMENT",
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "communeLibelle": "974 - La Plaine-des-Palmistes",
+        "codePostal": "97431",
+        "dateCreation": "2026-12-30T05:47:26.938Z",
         "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Equipier polyvalent / Equipière polyvalente de restauration rapide",
-        "romeDomaineCode": "G",
-        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
+        "romeLibelle": "Charcutier-traiteur / Charcutière-traiteuse",
+        "romeDomaineCode": "D",
+        "romeDomaine": "Commerce, vente et grande distribution",
+        "experienceExige": "D",
+        "experienceLibelle": "Débutant accepté",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/218BSWQ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.625783,
+          -21.135044
+        ]
+      },
+      "properties": {
+        "id": "217SRNW",
+        "intitule": "Chef de chantier gros oeuvre (H/F)",
+        "entreprise": "MAITRE CARRE SUD",
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "communeLibelle": "974 - La Plaine-des-Palmistes",
+        "codePostal": "97431",
+        "dateCreation": "2026-12-17T06:37:16.136Z",
+        "salaireLibelle": null,
+        "romeLibelle": "Chef / Cheffe de chantier bâtiment",
+        "romeDomaineCode": "F",
+        "romeDomaine": "Construction, bâtiment et travaux publics",
         "experienceExige": "E",
-        "experienceLibelle": "3 Mois",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217ZDMP"
+        "experienceLibelle": "5 An(s)",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SRNW"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.625783,
+          -21.135044
+        ]
+      },
+      "properties": {
+        "id": "217SRNG",
+        "intitule": "Maçon / Maçonne (H/F) coeff 126/137",
+        "entreprise": "MAITRE CARRE SUD",
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "communeLibelle": "974 - La Plaine-des-Palmistes",
+        "codePostal": "97431",
+        "dateCreation": "2026-12-17T05:53:21.057Z",
+        "salaireLibelle": null,
+        "romeLibelle": "Maçon / Maçonne",
+        "romeDomaineCode": "F",
+        "romeDomaine": "Construction, bâtiment et travaux publics",
+        "experienceExige": "E",
+        "experienceLibelle": "3 An(s) - COEFF 126/137",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SRNG"
       }
     },
     {
@@ -352,33 +379,6 @@
         "experienceExige": "E",
         "experienceLibelle": "1 An(s) - Expérience réussie en grande distrib",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PNVV"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.319415,
-          -20.960909
-        ]
-      },
-      "properties": {
-        "id": "217DMTS",
-        "intitule": "Pâtissier - Ouverture de notre cookie shop/coffee shop (H/F",
-        "entreprise": "LA KAZ COOKIE",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - Le Port - Le port",
-        "codePostal": "97420",
-        "dateCreation": "2026-12-02T14:23:27.178Z",
-        "salaireLibelle": "Mensuel de 1897.35 Euros",
-        "romeLibelle": "Pâtissier / Pâtissière",
-        "romeDomaineCode": "D",
-        "romeDomaine": "Commerce, vente et grande distribution",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DMTS"
       }
     },
     {
@@ -777,7 +777,7 @@
         "communeLibelle": "974 - ST BENOIT",
         "codePostal": "97437",
         "dateCreation": "2026-12-28T12:22:29.388Z",
-        "salaireLibelle": "Mensuel de 1992.22 Euros",
+        "salaireLibelle": "Mensuel de 1707.96 Euros",
         "romeLibelle": "Hôte / Hôtesse de caisse",
         "romeDomaineCode": "D",
         "romeDomaine": "Commerce, vente et grande distribution",
@@ -1039,33 +1039,6 @@
         ]
       },
       "properties": {
-        "id": "217VWZF",
-        "intitule": "Chauffeur-livreur préparateur / Chauffeuse-livreuse préparatrice de commandes (H/F)",
-        "entreprise": "LOGISTIC-TRANS-PREMA",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST DENIS",
-        "codePostal": "97400",
-        "dateCreation": "2026-12-21T08:48:40.138Z",
-        "salaireLibelle": "Horaire de 12.81 Euros",
-        "romeLibelle": "Chauffeur-livreur préparateur / Chauffeuse-livreuse préparatrice de commandes",
-        "romeDomaineCode": "N",
-        "romeDomaine": "Transport et logistique",
-        "experienceExige": "E",
-        "experienceLibelle": "1 An(s) - Sur poste similaire",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217VWZF"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.446322,
-          -20.896054
-        ]
-      },
-      "properties": {
         "id": "217VWMP",
         "intitule": "Aide ménager / Aide ménagère à domicile",
         "entreprise": "M IBRAHIM MOUSSA MANGROLIA",
@@ -1147,6 +1120,60 @@
         ]
       },
       "properties": {
+        "id": "218BTLN",
+        "intitule": "COMMERCIAL B2B (H/F)",
+        "entreprise": "ABCAFE",
+        "typeContrat": "CDD",
+        "typeContratLibelle": "CDD - 3 Mois",
+        "communeLibelle": "974 - ST DENIS",
+        "codePostal": "97400",
+        "dateCreation": "2026-12-30T08:01:47.787Z",
+        "salaireLibelle": null,
+        "romeLibelle": "Commercial / Commerciale grands comptes et entreprises",
+        "romeDomaineCode": "D",
+        "romeDomaine": "Commerce, vente et grande distribution",
+        "experienceExige": "E",
+        "experienceLibelle": "5 An(s) - Vente-Boissons-Agroalimentaire-Dist.",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/218BTLN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.446322,
+          -20.896054
+        ]
+      },
+      "properties": {
+        "id": "218BSWN",
+        "intitule": "Gestionnaire comptable",
+        "entreprise": "COMPAGNIE LAITIERE DES MASCAREIGNES",
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "communeLibelle": "974 - ST DENIS",
+        "codePostal": "97400",
+        "dateCreation": "2026-12-30T05:42:36.843Z",
+        "salaireLibelle": null,
+        "romeLibelle": "Comptable",
+        "romeDomaineCode": "M",
+        "romeDomaine": "Support à l'entreprise",
+        "experienceExige": "E",
+        "experienceLibelle": "2 An(s) - Même type de poste",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/218BSWN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.446322,
+          -20.896054
+        ]
+      },
+      "properties": {
         "id": "217YZGD",
         "intitule": "Monteur / Monteuse de panneaux photovoltaïques",
         "entreprise": "Entreprise non précisée",
@@ -1189,6 +1216,33 @@
         "experienceExige": "E",
         "experienceLibelle": "12 Mois - EN LABORATOIRE",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217XCFP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.446322,
+          -20.896054
+        ]
+      },
+      "properties": {
+        "id": "217WYHL",
+        "intitule": "Frigoriste maintenance des clims, réparation et installation (H/F)",
+        "entreprise": "ASSOCIATION FREDERIC LEVAVASSEUR",
+        "typeContrat": "CDD",
+        "typeContratLibelle": "CDD - 15 Jour(s)",
+        "communeLibelle": "974 - ST DENIS",
+        "codePostal": "97400",
+        "dateCreation": "2026-12-22T05:35:26.893Z",
+        "salaireLibelle": null,
+        "romeLibelle": "Frigoriste",
+        "romeDomaineCode": "I",
+        "romeDomaine": "Installation et maintenance",
+        "experienceExige": "E",
+        "experienceLibelle": "2 An(s)",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217WYHL"
       }
     },
     {
@@ -1336,33 +1390,6 @@
         ]
       },
       "properties": {
-        "id": "217QYDW",
-        "intitule": "Manipulateur en radiothérapie (H/F)",
-        "entreprise": "SOC GESTION CLINIQUE STE-CLOTILDE",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST DENIS",
-        "codePostal": "97400",
-        "dateCreation": "2026-12-15T12:46:38.278Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Manipulateur / Manipulatrice d'électroradiologie médicale",
-        "romeDomaineCode": "J",
-        "romeDomaine": "Santé",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté - Expérience appréciée",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217QYDW"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.446322,
-          -20.896054
-        ]
-      },
-      "properties": {
         "id": "217QMHT",
         "intitule": "Caviste (H/F)",
         "entreprise": "CASTEL",
@@ -1417,6 +1444,33 @@
         ]
       },
       "properties": {
+        "id": "217FSYW",
+        "intitule": "Vendeur Conseil (H/F)",
+        "entreprise": "BASTIDE LE CONFORT MEDICAL",
+        "typeContrat": "CDD",
+        "typeContratLibelle": "CDD - 6 Mois",
+        "communeLibelle": "974 - Saint-Denis - STE-CLOTILDE",
+        "codePostal": "97400",
+        "dateCreation": "2026-12-03T14:58:29.157Z",
+        "salaireLibelle": "Mensuel de 1897.35 Euros",
+        "romeLibelle": "Conseiller / Conseillère en matériel médical ou paramédical",
+        "romeDomaineCode": "D",
+        "romeDomaine": "Commerce, vente et grande distribution",
+        "experienceExige": "E",
+        "experienceLibelle": "2 An(s)",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FSYW"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.446322,
+          -20.896054
+        ]
+      },
+      "properties": {
         "id": "217MCZC",
         "intitule": "Directeur / Directrice d'établissement de restauration rapide (H/F)",
         "entreprise": "KFC",
@@ -1432,33 +1486,6 @@
         "experienceExige": "E",
         "experienceLibelle": "3 An(s) - Sur poste similaire",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MCZC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.446322,
-          -20.896054
-        ]
-      },
-      "properties": {
-        "id": "217FMGF",
-        "intitule": "Ouvrier polyvalent en usine (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 3 Mois",
-        "communeLibelle": "974 - ST DENIS",
-        "codePostal": "97400",
-        "dateCreation": "2026-12-03T11:48:28.399Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Agent / Agente de production en industrie alimentaire",
-        "romeDomaineCode": "H",
-        "romeDomaine": "Industrie",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FMGF"
       }
     },
     {
@@ -1714,33 +1741,6 @@
         ]
       },
       "properties": {
-        "id": "217FKXK",
-        "intitule": "Employé polyvalent / Employée polyvalente de restauration",
-        "entreprise": "POKAWA",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST DENIS",
-        "codePostal": "97400",
-        "dateCreation": "2026-12-03T11:18:54.804Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Equipier polyvalent / Equipière polyvalente de restauration rapide",
-        "romeDomaineCode": "G",
-        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FKXK"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.446322,
-          -20.896054
-        ]
-      },
-      "properties": {
         "id": "216ZRRQ",
         "intitule": "Comptable général / Comptable générale",
         "entreprise": "Entreprise non précisée",
@@ -1903,21 +1903,21 @@
         ]
       },
       "properties": {
-        "id": "217FQDG",
-        "intitule": "Consultant pricing & revenue management (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "LIB",
-        "typeContratLibelle": "Profession libérale",
-        "communeLibelle": "974 - ST LEU - Océan Indien",
+        "id": "217TCQK",
+        "intitule": "Monteur électricien / Monteuse électricienne",
+        "entreprise": "ELECTROTECHNIQUE OCEAN INDIEN",
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "communeLibelle": "974 - ST LEU",
         "codePostal": "97416",
-        "dateCreation": "2026-12-03T13:06:13.296Z",
+        "dateCreation": "2026-12-17T13:39:25.080Z",
         "salaireLibelle": null,
-        "romeLibelle": "Yield manager",
-        "romeDomaineCode": "G",
-        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
+        "romeLibelle": "Electricien / Electricienne du bâtiment",
+        "romeDomaineCode": "F",
+        "romeDomaine": "Construction, bâtiment et travaux publics",
         "experienceExige": "E",
-        "experienceLibelle": "5 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FQDG"
+        "experienceLibelle": "24 Mois",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TCQK"
       }
     },
     {
@@ -2384,8 +2384,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          55.296018,
-          -21.020428
+          55.285337,
+          -21.029683
         ]
       },
       "properties": {
@@ -2605,33 +2605,6 @@
         ]
       },
       "properties": {
-        "id": "217BQCX",
-        "intitule": "Opérateur ITV et essais d'étanchéité sur réseaux d'eaux usées (H/F)",
-        "entreprise": "TECHNOLOGIE RESEAUX REUNION",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST PAUL - Déplacement sur toute l'ile",
-        "codePostal": "97411",
-        "dateCreation": "2026-12-01T08:57:47.748Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Agent / Agente d'exploitation des réseaux d'assainissement",
-        "romeDomaineCode": "K",
-        "romeDomaine": "Services à la personne et à la collectivité",
-        "experienceExige": "E",
-        "experienceLibelle": "2 An(s) - Sur un poste similaire",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217BQCX"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.296018,
-          -21.020428
-        ]
-      },
-      "properties": {
         "id": "216XZHH",
         "intitule": "RESPONSABLE D'ÉQUIPE - DISPOSITIF CLAS (H/F)",
         "entreprise": "ASS OU GINGN",
@@ -2728,6 +2701,33 @@
         "experienceExige": "E",
         "experienceLibelle": "2 An(s) - Sur le même type de poste",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/216BWLV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.285337,
+          -21.029683
+        ]
+      },
+      "properties": {
+        "id": "218BTKX",
+        "intitule": "Serveur / Serveuse en restauration",
+        "entreprise": "GRAND OUEST",
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "communeLibelle": "974 - ST PAUL - BOUCAN CANOT",
+        "codePostal": "97411",
+        "dateCreation": "2026-12-30T07:20:17.755Z",
+        "salaireLibelle": null,
+        "romeLibelle": "Serveur / Serveuse en restauration",
+        "romeDomaineCode": "G",
+        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
+        "experienceExige": "E",
+        "experienceLibelle": "1 An(s) - En tant que serveur",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/218BTKX"
       }
     },
     {
@@ -3361,33 +3361,6 @@
         ]
       },
       "properties": {
-        "id": "217YCFM",
-        "intitule": "CHARGÉ(E) DE DÉVELOPPEMENT COMMERCIAL & MARKETING CHR (H/F)",
-        "entreprise": "SOC INDUST DES CAFES DE LA REUNION",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - Saint-Pierre",
-        "codePostal": "97410",
-        "dateCreation": "2026-12-23T07:49:15.875Z",
-        "salaireLibelle": "Annuel de 30000.0 Euros à 33000.0 Euros - Négociable selon profil et compétences",
-        "romeLibelle": "Responsable marketing",
-        "romeDomaineCode": "M",
-        "romeDomaine": "Support à l'entreprise",
-        "experienceExige": "E",
-        "experienceLibelle": "2 An(s) - Sur le même type de poste",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217YCFM"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
         "id": "217YBFM",
         "intitule": "RESPONSABLE QHSE (H/F) secteur Agroalimentaire",
         "entreprise": "Entreprise non précisée",
@@ -3550,60 +3523,6 @@
         ]
       },
       "properties": {
-        "id": "217GFFQ",
-        "intitule": "Collaborateur comptable JUNIOR (H/F)",
-        "entreprise": "HTP",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST PIERRE",
-        "codePostal": "97410",
-        "dateCreation": "2026-12-04T08:12:13.591Z",
-        "salaireLibelle": "Annuel de 22800.0 Euros à 25000.0 Euros",
-        "romeLibelle": "Comptable",
-        "romeDomaineCode": "M",
-        "romeDomaine": "Support à l'entreprise",
-        "experienceExige": "E",
-        "experienceLibelle": "5 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GFFQ"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
-        "id": "217GFDB",
-        "intitule": "Collaborateur comptable SENIOR (H/F)",
-        "entreprise": "HTP",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - ST PIERRE - SAINT-PIERRE ou ST-LEU selon votre préférence",
-        "codePostal": "97410",
-        "dateCreation": "2026-12-04T08:02:29.285Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Comptable",
-        "romeDomaineCode": "M",
-        "romeDomaine": "Support à l'entreprise",
-        "experienceExige": "E",
-        "experienceLibelle": "5 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GFDB"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
         "id": "217FNXZ",
         "intitule": "Mécanicien / Mécanicienne moto confirmé (H/F)",
         "entreprise": "Entreprise non précisée",
@@ -3685,33 +3604,6 @@
         ]
       },
       "properties": {
-        "id": "216XKBF",
-        "intitule": "Ouvrier polyvalent menuisier / maintenanceur (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 4 Mois",
-        "communeLibelle": "974 - ST PIERRE",
-        "codePostal": "97410",
-        "dateCreation": "2026-11-26T12:24:26.905Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Technicien / Technicienne de maintenance industrielle",
-        "romeDomaineCode": "I",
-        "romeDomaine": "Installation et maintenance",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/216XKBF"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.479132,
-          -21.329129
-        ]
-      },
-      "properties": {
         "id": "216BWSH",
         "intitule": "Manager Boulangerie Pâtisserie (H/F)",
         "entreprise": "Entreprise non précisée",
@@ -3754,6 +3646,33 @@
         "experienceExige": "E",
         "experienceLibelle": "4 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SRNK"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.479132,
+          -21.329129
+        ]
+      },
+      "properties": {
+        "id": "217MCNV",
+        "intitule": "Equipier polyvalent / Equipière polyvalente de restauration rapid (H/F)",
+        "entreprise": "FURIOUS SAINT PIERRE 786",
+        "typeContrat": "CDD",
+        "typeContratLibelle": "CDD - 6 Mois",
+        "communeLibelle": "974 - ST PIERRE",
+        "codePostal": "97410",
+        "dateCreation": "2026-12-10T07:10:35.848Z",
+        "salaireLibelle": "Horaire de 12.51 Euros - % du smic selon l'âge en contrat d'apprentissage",
+        "romeLibelle": "Equipier polyvalent / Equipière polyvalente de restauration rapide",
+        "romeDomaineCode": "G",
+        "romeDomaine": "Hôtellerie-restauration, tourisme, loisirs et animation",
+        "experienceExige": "E",
+        "experienceLibelle": "3 Mois",
+        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MCNV"
       }
     },
     {
@@ -3916,33 +3835,6 @@
         "experienceExige": "E",
         "experienceLibelle": "2 An(s)",
         "url": "https://candidat.francetravail.fr/offres/recherche/detail/217RRLM"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.526658,
-          -20.921316
-        ]
-      },
-      "properties": {
-        "id": "217JTMR",
-        "intitule": "Commercial en B to B (H/F)",
-        "entreprise": "ZOT'CAFE",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - SAINTE-MARIE",
-        "codePostal": "97438",
-        "dateCreation": "2026-12-08T06:50:17.729Z",
-        "salaireLibelle": null,
-        "romeLibelle": "Attaché commercial / Attachée commerciale",
-        "romeDomaineCode": "D",
-        "romeDomaine": "Commerce, vente et grande distribution",
-        "experienceExige": "E",
-        "experienceLibelle": "1 An(s)",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217JTMR"
       }
     },
     {
@@ -4225,60 +4117,6 @@
         ]
       },
       "properties": {
-        "id": "218BKVC",
-        "intitule": "Monteur / Monteuse de meubles",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "communeLibelle": "974 - LE TAMPON",
-        "codePostal": "97418",
-        "dateCreation": "2026-12-29T11:36:04.263Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
-        "romeLibelle": "Agent / Agente de montage en ameublement",
-        "romeDomaineCode": "H",
-        "romeDomaine": "Industrie",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/218BKVC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.537316,
-          -21.311069
-        ]
-      },
-      "properties": {
-        "id": "217FMLC",
-        "intitule": "Apprenti vendeur fruits et légumes (H/F)",
-        "entreprise": "Entreprise non précisée",
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 24 Mois",
-        "communeLibelle": "974 - LE TAMPON",
-        "codePostal": "97418",
-        "dateCreation": "2026-12-03T11:52:02.064Z",
-        "salaireLibelle": "Horaire de 12.51 Euros - SELON GRILLE APPRENTISSAGE",
-        "romeLibelle": "Vendeur / Vendeuse en épicerie",
-        "romeDomaineCode": "D",
-        "romeDomaine": "Commerce, vente et grande distribution",
-        "experienceExige": "D",
-        "experienceLibelle": "Débutant accepté",
-        "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FMLC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          55.537316,
-          -21.311069
-        ]
-      },
-      "properties": {
         "id": "217MKKF",
         "intitule": "(H/F)Gestionnaire de charges locatives",
         "entreprise": "SOCIETE DE DEVELOPPEMENT ET DE GESTION D",
@@ -4314,7 +4152,7 @@
         "communeLibelle": "974 - LE TAMPON",
         "codePostal": "97418",
         "dateCreation": "2026-12-21T12:31:59.783Z",
-        "salaireLibelle": "Horaire de 12.51 Euros",
+        "salaireLibelle": null,
         "romeLibelle": "Conseiller / Conseillère en économie sociale et familiale (CESF)",
         "romeDomaineCode": "K",
         "romeDomaine": "Services à la personne et à la collectivité",
